@@ -5,8 +5,8 @@
 class KronkCli < Formula
   desc "Terminal agent for local models served by Kronk"
   homepage "https://github.com/BardiaN/kronk-cli"
-  url "https://github.com/BardiaN/kronk-cli/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "8df61f9c98d39e2a14531b7d68cf1eed3631360da6b789f765ccbcb4d06a2752"
+  url "https://github.com/BardiaN/kronk-cli/archive/refs/tags/v0.12.2.tar.gz"
+  sha256 "6fed22c55126c6ed17d21ead099f490b515b80ebdcb88263b58f7d4ff7f6e696"
   license "Apache-2.0"
 
   depends_on "node"
